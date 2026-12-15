@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astrato": {
+      "type": "http",
+      "url": "https://app.astrato.io/mcp"
+    }
+  }
+}
