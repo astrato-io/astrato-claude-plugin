@@ -1,8 +1,8 @@
 ---
 name: astrato-visualizations
 description: >-
-  Integrate or modify governed Astrato charts in a browser app using @astrato-io/sdk and
-  @astrato-io/visualizations, including visualization definitions, Business Question bindings
+  Integrate or modify governed Astrato charts in a browser app using the Astrato SDK and
+  visualizations library, including visualization definitions, Business Question bindings
   and selection-based interactions.
   Use alongside astrato-apps for an Astrato App; app delivery and model authoring have separate owners.
 ---
@@ -29,7 +29,7 @@ Read **Interactivity guide** when changing selections, and **Query performance**
 preloads several tabs or a selection change re-queries many objects. Reuse the working client and
 mounting path in an existing app.
 
-Apply the dependency version rule in `astrato-apps`, or **Package versions** in
+Apply the release rule in `astrato-apps`, or the version notes in
 **Astrato App quickstart** when that skill is unavailable, including for externally hosted apps.
 
 1. Establish the app model and its documented authentication boundary before integration.

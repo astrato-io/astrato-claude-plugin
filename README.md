@@ -32,12 +32,10 @@ granting access, deleting) behind an explicit request from you.
 | `skills/astrato-mcp-tools` | Tool families and safety classes (publish, access and delete need explicit intent) |
 | `commands/` | `/astrato:discover`, `/astrato:build-dashboard`, `/astrato:model`, `/astrato:app` |
 
-## Get started
+## First use
 
-Add **Astrato** from the Claude plugin directory, then connect the `astrato` server and sign in
-with your Astrato account when Claude asks.
-
-Try `/astrato:discover` to see the semantic layers you can access.
+The first time Claude calls the Astrato server, it asks you to sign in with your Astrato
+account. Try `/astrato:discover` to see the semantic layers you can access.
 
 ## License
 
