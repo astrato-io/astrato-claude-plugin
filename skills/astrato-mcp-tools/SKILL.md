@@ -13,27 +13,6 @@ families, not a schema. Never guess arguments: read the tool's own schema. Call 
 first when identity or routing context is not already known. Every tool name starts with
 astrato.
 
-Tool families and their safety class:
-
-- **Context**: identity, tenant and design brief. Read.
-- **Semantic layer inspection, search and validation**: inspect layers, datasets, fields and
-  questions. Read.
-- **Data query and semantic layer question tools**: look up query references and answer
-  governed or bounded queries. Read, but costs warehouse compute. Their diagnostic option also
-  saves a private replay file, so turn it on only when diagnosing a query.
-- **Semantic layer prepare and apply tools**: two step authoring, where prepare previews and
-  apply writes. Write (draft only).
-- **Semantic layer edit sessions**: open, save or discard a draft. Write.
-- **Semantic layer create version and publish**: name a version, release a layer.
-  **Publish**: needs explicit user intent.
-- **Data connection and CSV import tools**: connections and imports. Write; connection secrets are entered by the user.
-- **Dashboard, pinboard and app builder tools**: create and edit dashboards, pins and apps.
-  Write; delete and unpublish are destructive.
-- **Workspace collection tools**: organise dashboards. Write; delete collection is destructive.
-- **Management access and directory tools**: grants, users and groups. **Access change**: needs
-  explicit intent.
-- **Support tools**: tickets and the weekly report. Submit ticket sends externally.
-
 Rules:
 
 - Prefer read tools. Inspect before changing; re-read after changing.
