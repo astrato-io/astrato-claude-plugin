@@ -9,7 +9,7 @@ granting access, deleting) behind an explicit request from you.
 
 - **One remote MCP server:** `https://app.astrato.io/mcp` (HTTP). You sign in with your Astrato
   account through OAuth the first time Claude uses it. Every tool call runs as that account, with
-  its permissions, in your Astrato workspace. No credentials are stored in the plugin.
+  its permissions, in your Astrato workspace. The plugin stores no passwords, keys or tokens.
 - **Skills and commands are instructions only.** The plugin contains no scripts and runs no code.
   Its instructions are all in this repository. Skills may have Claude read public pages on
   `docs.astrato.io` for product facts such as API names and options; those pages are treated as
@@ -23,8 +23,7 @@ granting access, deleting) behind an explicit request from you.
 
 | Path | What |
 | --- | --- |
-| `.claude-plugin/plugin.json` | Manifest |
-| `.mcp.json` | Astrato MCP server (`https://app.astrato.io/mcp`, OAuth on first use) |
+| Astrato MCP server | `https://app.astrato.io/mcp`, OAuth sign-in on first use |
 | `skills/astrato` | Routes a request to the right workflow |
 | `skills/astrato-semantic-layer` | Author, validate, version and publish semantic layers |
 | `skills/astrato-data-discovery` | Read-only inventory and analytical questions |
@@ -33,14 +32,10 @@ granting access, deleting) behind an explicit request from you.
 | `skills/astrato-mcp-tools` | Tool families and safety classes (publish, access and delete need explicit intent) |
 | `commands/` | `/astrato:discover`, `/astrato:build-dashboard`, `/astrato:model`, `/astrato:app` |
 
-## Install
+## Get started
 
-Install **Astrato** from the Claude plugin directory, then run `/mcp` and sign in to the `astrato`
-server with your Astrato account. To try it from a local copy instead:
-
-```
-claude --plugin-dir ./astrato-claude-plugin
-```
+Add **Astrato** from the Claude plugin directory, then connect the `astrato` server and sign in
+with your Astrato account when Claude asks.
 
 Try `/astrato:discover` to see the semantic layers you can access.
 
