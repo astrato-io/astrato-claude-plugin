@@ -9,22 +9,31 @@ description: >-
 # Astrato MCP tools and safety
 
 Tool names are discovered live from the connected Astrato MCP server; this map is a guide to
-families, not a schema. Never guess arguments: read the tool's own schema. Call
-`astrato_get_context` first when identity or routing context is not already known.
+families, not a schema. Never guess arguments: read the tool's own schema. Call the get context
+tool first when identity or routing context is not already known. Every tool name starts with
+astrato.
 
-| Family (names start with astrato) | Purpose                                                    | Class                                   |
-| ---------------------------- | ---------------------------------------------------------- | --------------------------------------- |
-| `get_context`                | Identity, tenant and design brief                          | read                                    |
-| `semantic_layer_list`, `get`, `search`, `validate` | Inspect layers, datasets, fields, questions | read                                    |
-| `data_prepare_query`, `data_execute_query`, `semantic_layer_execute_question` | Find query references; run governed or bounded queries | read (costs warehouse compute); the `debug` option also saves a private replay file, so pass it only when diagnosing a query |
-| Semantic layer prepare and apply tools | Two-step authoring: prepare previews, apply writes | write (draft only)                      |
-| `semantic_layer_begin_edit_session`, `commit`, `rollback` | Draft edit sessions                | write                                   |
-| `semantic_layer_create_version`, `publish` | Name a version, release a layer            | **publish**: needs explicit user intent |
-| Data prepare tools, `data_create_connection`, `data_apply_connection`, `data_import_csv` | Connections and imports | write; connection secrets are user-entered |
-| Dashboard, pinboard and app builder tools | Create and edit dashboards, pins, apps    | write; `delete` and `unpublish` destructive |
-| Workspace collection tools  | Organise dashboards                                        | write; `delete_collection` destructive  |
-| Management access and directory tools | Grants, users, groups                  | **access change**: needs explicit intent |
-| Support tools                     | Tickets and weekly report                                  | `submit_ticket` sends externally        |
+Tool families and their safety class:
+
+- **Get context**: identity, tenant and design brief. Read.
+- **Semantic layer list, get, search and validate**: inspect layers, datasets, fields and
+  questions. Read.
+- **Data prepare query, data execute query and semantic layer execute question**: find query
+  references and run governed or bounded queries. Read, but costs warehouse compute. Their debug
+  option also saves a private replay file, so turn it on only when diagnosing a query.
+- **Semantic layer prepare and apply tools**: two-step authoring, where prepare previews and
+  apply writes. Write (draft only).
+- **Semantic layer begin, commit and rollback edit session**: draft edit sessions. Write.
+- **Semantic layer create version and publish**: name a version, release a layer.
+  **Publish**: needs explicit user intent.
+- **Data prepare tools, create connection, apply connection and import CSV**: connections and
+  imports. Write; connection secrets are entered by the user.
+- **Dashboard, pinboard and app builder tools**: create and edit dashboards, pins and apps.
+  Write; delete and unpublish are destructive.
+- **Workspace collection tools**: organise dashboards. Write; delete collection is destructive.
+- **Management access and directory tools**: grants, users and groups. **Access change**: needs
+  explicit intent.
+- **Support tools**: tickets and the weekly report. Submit ticket sends externally.
 
 Rules:
 
@@ -36,7 +45,7 @@ Rules:
    version is not a publication; never report it as one.
 4. After a stale-revision error, re-read and prepare the change again. Do not force it.
 5. Never request, echo or store secrets. Connection secrets go through the documented
-   secure-action flow (`data_get_secure_action_status`) that the user completes.
+   secure-action flow, using the secure action status tool, which the user completes.
 6. Bound queries (limits, date ranges) and report filters, parameters and observation time
    with results.
 7. If the Astrato MCP server is not connected or authorised, say so and ask the user to connect
