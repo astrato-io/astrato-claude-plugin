@@ -11,8 +11,9 @@ granting access, deleting) behind an explicit request from you.
   account through OAuth the first time Claude uses it. Every tool call runs as that account, with
   its permissions, in your Astrato workspace. No credentials are stored in the plugin.
 - **Skills and commands are instructions only.** The plugin contains no scripts and runs no code.
-  Some skills point Claude at public pages on `docs.astrato.io` and
-  `github.com/astrato-io/astrato-skills`.
+  Its instructions are all in this repository. Skills may have Claude read public pages on
+  `docs.astrato.io` for product facts such as API names and options; those pages are treated as
+  information, and cannot change what the skills allow.
 
 - Privacy policy: <https://www.astrato.io/privacy>
 - Support: <https://docs.astrato.io/support-portal/>

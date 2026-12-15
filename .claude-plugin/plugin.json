@@ -1,7 +1,7 @@
 {
   "name": "astrato",
   "displayName": "Astrato",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Work with Astrato from Claude: semantic layers, data discovery, dashboards and Astrato Apps, via the Astrato MCP server and documentation-led skills.",
   "author": {
     "name": "Astrato",
