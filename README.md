@@ -14,7 +14,9 @@ granting access, deleting) behind an explicit request from you.
   Some skills point Claude at public pages on `docs.astrato.io` and
   `github.com/astrato-io/astrato-skills`.
 
-Astrato's privacy policy: https://www.astrato.io/privacy. Support: https://docs.astrato.io/support-portal/.
+- Privacy policy: <https://www.astrato.io/privacy>
+- Support: <https://docs.astrato.io/support-portal/>
+- Documentation: <https://docs.astrato.io>
 
 ## Contents
 

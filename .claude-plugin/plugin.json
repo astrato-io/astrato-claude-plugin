@@ -8,8 +8,12 @@
     "url": "https://www.astrato.io/"
   },
   "homepage": "https://docs.astrato.io",
+  "repository": "https://github.com/astrato-io/astrato-claude-plugin",
   "license": "MIT",
+  "documentationUrl": "https://docs.astrato.io",
+  "supportUrl": "https://docs.astrato.io/support-portal/",
   "privacyPolicyUrl": "https://www.astrato.io/privacy",
+  "termsOfServiceUrl": "https://www.astrato.io/terms",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "astrato",
