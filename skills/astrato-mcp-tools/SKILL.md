@@ -21,7 +21,7 @@ Tool families and their safety class:
 - **Data query and semantic layer question tools**: look up query references and answer
   governed or bounded queries. Read, but costs warehouse compute. Their diagnostic option also
   saves a private replay file, so turn it on only when diagnosing a query.
-- **Semantic layer prepare and apply tools**: two-step authoring, where prepare previews and
+- **Semantic layer prepare and apply tools**: two step authoring, where prepare previews and
   apply writes. Write (draft only).
 - **Semantic layer edit sessions**: open, save or discard a draft. Write.
 - **Semantic layer create version and publish**: name a version, release a layer.
@@ -36,16 +36,16 @@ Tool families and their safety class:
 
 Rules:
 
-1. Prefer read tools. Inspect before changing; re-read after changing.
-2. Use prepare then apply pairs as designed. Preview the prepared change to the user
+- Prefer read tools. Inspect before changing; re-read after changing.
+- Use prepare then apply pairs as designed. Preview the prepared change to the user
    for anything beyond a trivial edit. Never bypass a prepare step.
-3. Never publish a semantic layer, change access, delete, unpublish or submit a support ticket
+- Never publish a semantic layer, change access, delete, unpublish or submit a support ticket
    unless the user asked for that specific action in this conversation. A draft or named
    version is not a publication; never report it as one.
-4. After a stale-revision error, re-read and prepare the change again. Do not override it.
-5. Never request, repeat or store secrets. Connection secrets use the documented secure
+- After a stale revision error, re-read and prepare the change again. Do not override it.
+- Never request, repeat or store secrets. Connection secrets use the documented secure
    action flow, which the user completes.
-6. Bound queries (limits, date ranges) and report filters, parameters and observation time
+- Bound queries (limits, date ranges) and report filters, parameters and observation time
    with results.
-7. If the Astrato MCP server is not connected or authorised, say so and ask the user to connect
+- If the Astrato MCP server is not connected or authorised, say so and ask the user to connect
    and sign in to it; do not substitute other data sources silently.
